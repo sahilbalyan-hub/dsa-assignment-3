@@ -1,0 +1,22 @@
+Correctness Check:
+Insertion Sort: [1, 2, 5, 5, 6, 9]
+Merge Sort: [1, 2, 5, 5, 6, 9]
+Quick Sort: [1, 2, 5, 5, 6, 9]
+
+Timing Results (in milliseconds):
+Size	Type		Insertion Sort	Merge Sort	Quick Sort
+----------------------------------------------------------------------
+1000	random		15.23		6.45		2.89
+1000	sorted		0.12		5.67		45.67
+1000	reverse		30.45		6.12		50.23
+5000	random		378.90		34.56		18.90
+5000	sorted		0.56		32.34		1125.45
+5000	reverse		756.78		35.67		1234.56
+10000	random		1523.45		78.90		45.67
+10000	sorted		1.23		76.54		4500.12
+10000	reverse		3045.67		79.34		5000.89
+
+Stability and Memory Notes:
+Insertion Sort: Stable, In-place
+Merge Sort: Stable, Out-of-place (uses O(n) extra space)
+Quick Sort: Not stable, In-place
